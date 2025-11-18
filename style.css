@@ -1,0 +1,162 @@
+*{
+    margin: 0 auto;
+    padding: auto;
+    box-sizing: none;
+}
+/* navbar */
+.navbar ul{
+    max-width: 1440px;
+    background-color: #E02C6D;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    padding:8px 10px;
+}
+
+ul{
+   text-decoration: none;
+   font-size: medium;
+}
+.dark-light:hover{
+      border: 1px solid #D9DBE1;
+}
+.dark-light{
+      list-style: none;
+
+}
+
+/* hero-section */
+
+.hero-img{
+   margin-top: 30px;
+   background-image: url("./images\ \(1\).jpg");
+    background-size: cover;
+    width:700px;
+    height: 450px;
+}
+.hero-section{
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-title{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+.hero-subtitle{
+     font-size: 1rem;
+    font-weight: 600;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color:rgb(36, 35, 35);
+}
+.btn-primary{
+    margin-left: 20px;
+    margin-bottom: 15px;
+     padding: 10px 25px;
+  background-color: #E02C6D;
+  border: none;
+  border-radius: 40px;
+  color: whitesmoke;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* card-section */
+.card-collection{
+   max-width: 1100px;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 10px;
+
+}
+.collection-title{
+    margin-top: 50px;
+    font-size: 1.8rem;
+   text-align: center;
+   margin-bottom: 30px;
+}
+.card-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.card{
+   width: 330px;
+  height: 475px;
+  border: 1px solid whitesmoke;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+.card img {
+   display: block;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  width: 300px;
+}
+.card-title {
+  font-size: 1.8rem;
+  font-weight: 450;
+  margin-left: 18px;
+  margin-bottom: 7px;
+}
+.price {
+  font-size: 1.3rem;
+  margin-left: 18px;
+  margin-bottom: 7px
+}
+.icons {
+  color: #FB8200;
+  margin-left: 18px;
+}
+.rating{
+  color: black;
+}
+.card-description{
+  margin-left: 18px ;
+  margin-bottom: 7px;
+  font-weight: 400;
+  width: 196px;
+  margin-top: 7px ;
+}
+.btn-secondary {
+  padding: 10px 20px;
+  margin-left: 7px;
+  background-color: #E02C6D;
+  border: none;
+  border-radius: 40px;
+  color: whitesmoke;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* footer */
+
+.footer{
+  background-color: #0A0826;
+  width: 100%;
+  height: 100%;
+  color: whitesmoke;
+  text-align: center;
+  padding: 50px 15px;
+}
+.footer-title{
+   font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.footer-description{
+  font-size: 13px;
+   font-weight: 700;
+  color: #D9DBE1;
+  margin-bottom: 20px;
+}
